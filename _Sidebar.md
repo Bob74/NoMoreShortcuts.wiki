@@ -1,4 +1,4 @@
-* [Mod description](https://github.com/Bob74/NoMoreShortcuts/wiki)  
+* [Home](https://github.com/Bob74/NoMoreShortcuts/wiki)  
 
 * [How to install](https://github.com/Bob74/NoMoreShortcuts/wiki/How-to-install)  
 
