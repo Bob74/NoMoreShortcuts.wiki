@@ -1,4 +1,3 @@
-# Creating a new profile
 Profiles are XML files (= text files with `.xml` extension) and must be placed in `<GTA5 main folder>\scripts\NoMoreShortcuts`.  
 A profile has some mandatory informations that needs to be written.
 
