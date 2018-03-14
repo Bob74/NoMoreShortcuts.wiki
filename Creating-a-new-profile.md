@@ -19,8 +19,8 @@ The `<Menu>` section is *optional* (creates a menu when you call the contact).
 
 Documentations
 ---
-[Phone documentation](https://github.com/Bob74/NoMoreShortcuts/wiki/Phone) contains all parameters supported for the phone section.  
-[Menu documentation](https://github.com/Bob74/NoMoreShortcuts/wiki/Menu) contains everything you need to know to create a menu.
+[Phone documentation](https://github.com/Bob74/NoMoreShortcuts/wiki/Phone-section) contains all parameters supported for the phone section.  
+[Menu documentation](https://github.com/Bob74/NoMoreShortcuts/wiki/Menu-section) contains everything you need to know to create a menu.
 
 Example 1 - Simple
 ---
