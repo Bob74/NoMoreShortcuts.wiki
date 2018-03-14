@@ -19,4 +19,4 @@ Installing an existing profile
 ---
 * Paste XML file into **scripts\NoMoreShortcuts** folder.
 * Edit XML file in order to have the same key(s) between the mod config and the profile.  
-Here is a list of all key codes: [Keys](https://github.com/Bob74/NoMoreShortcuts/blob/master/doc/keys.md).
+Here is a list of all key codes: [Key codes list](https://github.com/Bob74/NoMoreShortcuts/wiki/Key-codes-list).
