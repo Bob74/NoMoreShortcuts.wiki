@@ -7,4 +7,4 @@
   * [Menu section](https://github.com/Bob74/NoMoreShortcuts/wiki/Menu-section)
 
 * [Creating a notification](https://github.com/Bob74/NoMoreShortcuts/wiki/Creating-a-notification)  
-* [Keys codes to use](https://github.com/Bob74/NoMoreShortcuts/wiki/Keys-codes-to-use)  
+* [Key codes list](https://github.com/Bob74/NoMoreShortcuts/wiki/Key-codes-list)  
