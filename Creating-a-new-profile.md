@@ -20,7 +20,8 @@ The `<Menu>` section is *optional* (creates a menu when you call the contact).
 Documentations
 ---
 [Phone documentation](https://github.com/Bob74/NoMoreShortcuts/wiki/Phone-section) contains all parameters supported for the phone section.  
-[Menu documentation](https://github.com/Bob74/NoMoreShortcuts/wiki/Menu-section) contains everything you need to know to create a menu.
+[Menu documentation](https://github.com/Bob74/NoMoreShortcuts/wiki/Menu-section) contains everything you need to know to create a menu.  
+[Key codes list](https://github.com/Bob74/NoMoreShortcuts/wiki/Key-codes-list) contains all valid key codes to use for your shortcut keys.
 
 Example 1 - Simple
 ---
