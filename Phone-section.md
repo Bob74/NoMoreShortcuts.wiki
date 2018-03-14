@@ -58,4 +58,4 @@ The value is from 0 to 100.
 
 (Optional) Notifications
 ---
-You can display a notification when the contact answer the call. See [Notifications](https://github.com/Bob74/NoMoreShortcuts/blob/master/doc/notifications.md).
+You can display a notification when the contact answer the call. [Creating a notification](https://github.com/Bob74/NoMoreShortcuts/wiki/Creating-a-notification).
