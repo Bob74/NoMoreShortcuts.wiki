@@ -25,7 +25,7 @@ You can set multiple keys if the mod allow it:
 ---
 The icon of the contact.  
 Find the full list of values here: https://wiki.gtanet.work/index.php?title=Notification_Pictures (try to be creative!)
->If you don't put `<ContactIcon>` in your profile, the value will be automatically set to CHAR_DEFAULT.
+>If you don't put `<ContactIcon>` in your profile, the value will be automatically set to CHAR_DEFAULT ![](https://i.imgur.com/U4gnpuS.png).
 ```XML
 <ContactIcon>CHAR_DEFAULT</ContactIcon>
 ```
