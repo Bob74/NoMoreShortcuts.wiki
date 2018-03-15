@@ -1,4 +1,4 @@
-The `<Phone>` section is **mandatory** and describes the contact to add to the phone.  
+The `<Phone>` section is **required** and describes the contact to add to the phone.  
 It contains its name, icon, the key(s) to press and other parameters.
 
 ---
