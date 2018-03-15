@@ -1,5 +1,5 @@
 Profiles are XML files (= text files with `.xml` extension) and must be placed in `<GTA5 main folder>\scripts\NoMoreShortcuts`.  
-A profile has some **required** parameters that needs to be filled
+A profile has some **required** parameters that needs to be filled.  
 Profiles contains two main parts: `<Phone>` and `<Menu>`
 ```XML
 <?xml version="1.0" encoding="utf-8"?>
@@ -12,7 +12,7 @@ Profiles contains two main parts: `<Phone>` and `<Menu>`
     </Menu>
 </NMS>
 ```
-The `<Phone>` section is **mandatory** since it creates the phone contact.  
+The `<Phone>` section is **required** since it creates the phone contact.  
 The `<Menu>` section is *optional* (creates a menu when you call the contact).  
 >Menus are useful if a mod uses many shortcuts or if you want to pack differents mods into a single contact.
 
