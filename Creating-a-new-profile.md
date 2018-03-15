@@ -35,7 +35,7 @@ Example 1 - Simple
     </Phone>
 </NMS>
 ```
-It will add contact named "Name of the contact" which will press "F1" for you when you call it.  
+It will add contact named **Native Trainer** which will press **F4** for you when you call it.  
 
 Example 2 - Complete
 ---
